@@ -9,7 +9,7 @@
     
     const url = typeof args[0] === 'string' ? args[0] : (args[0] && args[0].url ? args[0].url : '');
     
-    const match = url.match(/\/api\/v1\/friendships\/.+\/(followers|following)\//);
+    const match = url.match(/\/api\/v1\/friendships\/\d+\/(followers|following)/);
     if (match) {
       const type = match[1];
       console.log(`IG Follow Analyzer: Intercepted fetch for ${type}`);
@@ -47,7 +47,7 @@
       super();
       this.addEventListener('load', function() {
         if (!this.responseURL) return;
-        const match = this.responseURL.match(/\/api\/v1\/friendships\/.+\/(followers|following)\//);
+        const match = this.responseURL.match(/\/api\/v1\/friendships\/\d+\/(followers|following)/);
         if (match) {
           const type = match[1];
           console.log(`IG Follow Analyzer: Intercepted XHR for ${type}`);

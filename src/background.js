@@ -31,3 +31,9 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     });
   }
 });
+
+chrome.action.onClicked.addListener((tab) => {
+  chrome.tabs.sendMessage(tab.id, { type: 'TOGGLE_UI' }).catch(() => {
+    console.log('IG Follow Analyzer: Could not send toggle message, page might not be fully loaded.');
+  });
+});

@@ -24,13 +24,16 @@
       "run_at": "document_start"
     }
   ],
-  "action": {
-    "default_popup": "src/popup.html"
-  },
+  "action": {},
   "web_accessible_resources": [
     {
       "resources": [
-        "src/injected.js"
+        "src/injected.js",
+        "src/popup.html",
+        "src/popup.css",
+        "src/popup.js",
+        "src/compare.js",
+        "src/module-shim.js"
       ],
       "matches": [
         "https://www.instagram.com/*"
