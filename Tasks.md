@@ -44,9 +44,9 @@ and why; read this file for what's already done and what's next.
 ```
 current_branch: phase-2-fetch-hook-capture
 current_phase: Phase 2
-next_task: TASK-007
+next_task: TASK-008
 status: in progress
-last_commit: add fetch hook for injected.js
+last_commit: add xhr fallback hook
 ```
 
 *(Antigravity: overwrite this block — and only this block — every time
@@ -69,7 +69,7 @@ review`, stop.
 
 - [x] TASK-005 — `manifest.json` (MV3 skeleton, permissions, host perms)
 - [x] TASK-006 — `src/injected.js` fetch hook + postMessage relay
-- [ ] TASK-007 — XHR fallback hook, confirm which one Instagram actually uses
+- [x] TASK-007 — XHR fallback hook, confirm which one Instagram actually uses
 - [ ] TASK-008 — `src/content.js` bridge (inject + relay to background)
 - [ ] TASK-009 — `src/background.js` storage + dedup by pk
 - [ ] TASK-010 — manual verification pass (Rimon scrolls real IG, confirms
