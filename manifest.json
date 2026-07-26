@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Local Instagram Follow Analyzer",
+  "version": "1.0",
+  "description": "Locally analyzes followers and following lists.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.instagram.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup.html"
+  }
+}
