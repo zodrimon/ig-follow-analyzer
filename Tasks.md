@@ -44,9 +44,9 @@ and why; read this file for what's already done and what's next.
 ```
 current_branch: phase-3-popup-ui-and-export
 current_phase: Phase 3
-next_task: TASK-015
-status: in progress
-last_commit: add popup.js logic for compare, export, reset
+next_task: (Phase 3 complete)
+status: Phase 3 PR open, awaiting review
+last_commit: add README.md with usage flow
 ```
 
 *(Antigravity: overwrite this block — and only this block — every time
@@ -86,7 +86,7 @@ checked by Rimon after manual confirmation → open PR into `main`, set
 - [x] TASK-012 — `popup.js` wiring: capture mode toggle, Compare, render
 - [x] TASK-013 — Export CSV + Export JSON
 - [x] TASK-014 — Reset with confirm step
-- [ ] TASK-015 — `README.md` (load unpacked + usage flow)
+- [x] TASK-015 — `README.md` (load unpacked + usage flow)
 
 **Phase gate:** all five checked, full flow tested end to end on a real
 account by Rimon → open PR into `main`, set `status: Phase 3 PR open,
