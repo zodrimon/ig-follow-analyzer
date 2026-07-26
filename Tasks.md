@@ -42,11 +42,11 @@ and why; read this file for what's already done and what's next.
 ## Resume here
 
 ```
-current_branch: main
-current_phase: not started
-next_task: TASK-001
-status: waiting to start Phase 1
-last_commit: (none yet)
+current_branch: phase-1-comparison-engine
+current_phase: Phase 1
+next_task: TASK-002
+status: in progress
+last_commit: add sample followers and following test fixtures
 ```
 
 *(Antigravity: overwrite this block — and only this block — every time
@@ -56,7 +56,7 @@ progress changes. Everything below is the checklist that block points into.)*
 
 ## Phase 1 — comparison engine (branch: `phase-1-comparison-engine`)
 
-- [ ] TASK-001 — sample `followers.json` / `following.json` test fixtures
+- [x] TASK-001 — sample `followers.json` / `following.json` test fixtures
 - [ ] TASK-002 — `src/compare.js` pure compare function
 - [ ] TASK-003 — node CLI runner printing the three lists + counts
 - [ ] TASK-004 — edge cases: empty lists, dup pk, username drift

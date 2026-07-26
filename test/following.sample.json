@@ -1,0 +1,22 @@
+[
+  { "pk": 11, "username": "mutual_one", "full_name": "Mutual One", "is_private": false, "is_verified": true },
+  { "pk": 12, "username": "mutual_two", "full_name": "Mutual Two", "is_private": true, "is_verified": false },
+  { "pk": 13, "username": "mutual_three", "full_name": "Mutual Three", "is_private": false, "is_verified": false },
+  { "pk": 14, "username": "mutual_four", "full_name": "Mutual Four", "is_private": false, "is_verified": false },
+  { "pk": 15, "username": "mutual_five", "full_name": "Mutual Five", "is_private": false, "is_verified": false },
+  { "pk": 16, "username": "mutual_six", "full_name": "Mutual Six", "is_private": true, "is_verified": false },
+  { "pk": 17, "username": "mutual_seven", "full_name": "Mutual Seven", "is_private": false, "is_verified": false },
+  { "pk": 18, "username": "mutual_eight", "full_name": "Mutual Eight", "is_private": false, "is_verified": false },
+  { "pk": 19, "username": "mutual_nine", "full_name": "Mutual Nine", "is_private": false, "is_verified": true },
+  { "pk": 20, "username": "mutual_ten", "full_name": "Mutual Ten", "is_private": false, "is_verified": false },
+  { "pk": 21, "username": "following_one", "full_name": "Following One", "is_private": true, "is_verified": false },
+  { "pk": 22, "username": "following_two", "full_name": "Following Two", "is_private": false, "is_verified": true },
+  { "pk": 23, "username": "following_three", "full_name": "Following Three", "is_private": false, "is_verified": false },
+  { "pk": 24, "username": "following_four", "full_name": "Following Four", "is_private": true, "is_verified": false },
+  { "pk": 25, "username": "following_five", "full_name": "Following Five", "is_private": false, "is_verified": false },
+  { "pk": 26, "username": "following_six", "full_name": "Following Six", "is_private": false, "is_verified": false },
+  { "pk": 27, "username": "following_seven", "full_name": "Following Seven", "is_private": false, "is_verified": false },
+  { "pk": 28, "username": "following_eight", "full_name": "Following Eight", "is_private": false, "is_verified": false },
+  { "pk": 29, "username": "following_nine", "full_name": "Following Nine", "is_private": false, "is_verified": true },
+  { "pk": 30, "username": "following_ten", "full_name": "Following Ten", "is_private": false, "is_verified": false }
+]
