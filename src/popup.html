@@ -3,8 +3,40 @@
 <head>
   <meta charset="utf-8">
   <title>Local Instagram Follow Analyzer</title>
+  <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-  <h1>Placeholder</h1>
+  <div class="container">
+    <h2>IG Follow Analyzer</h2>
+    
+    <div class="card">
+      <div class="mode-toggles">
+        <button id="btnCaptureFollowers" class="btn active">Capture Followers</button>
+        <button id="btnCaptureFollowing" class="btn">Capture Following</button>
+      </div>
+      <p class="status">Current Capture Mode: <strong id="currentModeDisplay">followers</strong></p>
+    </div>
+
+    <div class="stats">
+      <div class="stat-box">
+        <span class="stat-label">Followers</span>
+        <span class="stat-value" id="countFollowers">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Following</span>
+        <span class="stat-value" id="countFollowing">0</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="btnCompare" class="btn primary">Compare</button>
+      <button id="btnReset" class="btn danger">Reset</button>
+    </div>
+
+    <div id="results" class="hidden">
+      <!-- To be filled by popup.js -->
+    </div>
+  </div>
+  <script src="popup.js"></script>
 </body>
 </html>

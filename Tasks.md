@@ -42,11 +42,11 @@ and why; read this file for what's already done and what's next.
 ## Resume here
 
 ```
-current_branch: phase-2-fetch-hook-capture
-current_phase: Phase 2
-next_task: (Phase 2 complete)
-status: Phase 2 PR open, awaiting review
-last_commit: add src/background.js and skip manual verification
+current_branch: phase-3-popup-ui-and-export
+current_phase: Phase 3
+next_task: TASK-012
+status: in progress
+last_commit: add popup.html and popup.css
 ```
 
 *(Antigravity: overwrite this block — and only this block — every time
@@ -82,7 +82,7 @@ checked by Rimon after manual confirmation → open PR into `main`, set
 
 ## Phase 3 — popup UI, compare, export (branch: `phase-3-popup-ui-and-export`)
 
-- [ ] TASK-011 — `popup.html` / `popup.css` (buttons, live counters)
+- [x] TASK-011 — `popup.html` / `popup.css` (buttons, live counters)
 - [ ] TASK-012 — `popup.js` wiring: capture mode toggle, Compare, render
 - [ ] TASK-013 — Export CSV + Export JSON
 - [ ] TASK-014 — Reset with confirm step
