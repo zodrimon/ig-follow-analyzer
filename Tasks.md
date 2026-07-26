@@ -44,9 +44,9 @@ and why; read this file for what's already done and what's next.
 ```
 current_branch: phase-2-fetch-hook-capture
 current_phase: Phase 2
-next_task: TASK-008
+next_task: TASK-009
 status: in progress
-last_commit: add xhr fallback hook
+last_commit: add src/content.js bridge and update manifest
 ```
 
 *(Antigravity: overwrite this block — and only this block — every time
@@ -70,7 +70,7 @@ review`, stop.
 - [x] TASK-005 — `manifest.json` (MV3 skeleton, permissions, host perms)
 - [x] TASK-006 — `src/injected.js` fetch hook + postMessage relay
 - [x] TASK-007 — XHR fallback hook, confirm which one Instagram actually uses
-- [ ] TASK-008 — `src/content.js` bridge (inject + relay to background)
+- [x] TASK-008 — `src/content.js` bridge (inject + relay to background)
 - [ ] TASK-009 — `src/background.js` storage + dedup by pk
 - [ ] TASK-010 — manual verification pass (Rimon scrolls real IG, confirms
       storage) — **cannot be checked by Antigravity itself; leave for Rimon

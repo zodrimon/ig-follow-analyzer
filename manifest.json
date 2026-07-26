@@ -26,5 +26,15 @@
   ],
   "action": {
     "default_popup": "src/popup.html"
-  }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/injected.js"
+      ],
+      "matches": [
+        "https://www.instagram.com/*"
+      ]
+    }
+  ]
 }
